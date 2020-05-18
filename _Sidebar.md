@@ -20,8 +20,10 @@
 ------------------
 
 + [[Installation|Client-Installation]]
-+ [[Creation|Client-Creation]]
-+ [[Search|Client-Search]]
++ [[Vault Creation|Client-Creation]]
++ [[Inventor Creation|Inventor-Creation]]
++ [[Vault Search|Client-Search]]
++ [[Inventor Search|Inventor-Search]]
 + [[Bill Of Material|Client-BOM]]
 
 
