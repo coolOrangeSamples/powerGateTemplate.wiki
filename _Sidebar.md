@@ -35,7 +35,7 @@
 
 + [[Installation|Plugin-Installation]]
 + [[Configuration|Plugin-Configuration]]
-+ [Logging](https://www.coolorange.com/wiki/doku.php?id=powergateserver:logging)
++ [[Loggign|Server-Logging]]
 + [[Plugin Definition|Plugin-Definition]]
 
 #### Developers
