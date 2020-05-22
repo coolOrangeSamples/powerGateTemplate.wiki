@@ -25,6 +25,7 @@
 + [[Vault Search|Client-Search]]
 + [[Inventor Search|Search-Inventor]]
 + [[Bill Of Material|Client-BOM]]
++ [[Logging|Client-Logging]]
 
 
 <img src="https://user-images.githubusercontent.com/36075173/46519891-55738700-c87a-11e8-942e-04c7412ae5e0.png" height="35" width="35" alt="powerGateServer Logo" align="left"> ERP Server Plugin
