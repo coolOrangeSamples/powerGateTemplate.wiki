@@ -35,7 +35,7 @@
 
 + [[Installation|Plugin-Installation]]
 + [[Configuration|Plugin-Configuration]]
-+ [[Loggign|Server-Logging]]
++ [[Logging|Server-Logging]]
 + [[Plugin Definition|Plugin-Definition]]
 
 #### Developers
