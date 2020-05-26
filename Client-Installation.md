@@ -29,9 +29,9 @@ The latest version of the installer _([MSI file](https://docs.microsoft.com/en-u
 
 PowerShell and XML files are installed under :
 + `C:\ProgramData\Autodesk\Vault {YEAR}\Extensions\Datastandard\Vault.Custom`
-+ `C:\ProgramData\Autodesk\Vault {YEAR}\Extensions\Datastandard\Powergate`(modules) 
 + `C:\ProgramData\Autodesk\Vault {YEAR}\Extensions\Datastandard\CAD.Custom`
-
++ `C:\ProgramData\coolOrange\powerGate`
++ `C:\ProgramData\coolOrange\powerEvents`
 
 ### Updates
 
