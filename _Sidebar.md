@@ -21,13 +21,15 @@
 
 + [[Installation|Client-Installation]]
   + [[Configuration|Client-Configuration]]
-+ [[powerEvents restrictions|powerEvents-restrictions]]
-+ [[PDF Export|PDF-Export]]
-+ [[Vault Creation|Client-Creation]]
-+ [[Inventor Creation|Creation-Inventor]]
-+ [[Vault Search|Client-Search]]
-+ [[Inventor Search|Search-Inventor]]
-+ [[Bill Of Material|Client-BOM]]
++ [[Inventor Workflows|Creation-Inventor]]
+  + [[Create new assembly|Inventor-Create-Assembly]]
+  + [[Change assembly|Inventor-Change-Assembly]]
+  + [[Inventor Search|Search-Inventor]]
++ [[Vault Workflows|Client-Creation]]
+  + [[Restrict release|powerEvents-restrictions]]
+  + [[PDF Export|PDF-Export]]
+  + [[Vault Search|Client-Search]]
+  + [[BOM Workflow|Client-BOM]]
 + [[Logging|Client-Logging]]
 
 
