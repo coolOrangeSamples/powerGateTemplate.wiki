@@ -2,7 +2,8 @@
 
 Here we will show you:
 1. How to create a simple assembly with Inventor
-1. Create new ERP items
+1. Create new ERP item for the assembly
+1. Link an existing ERP item to a sub-part
 1. Insert a virtual component from ERP
 1. Insert a raw material from ERP
 
@@ -42,3 +43,23 @@ First, in the Data Standard dialog you need to select the Vault Category:
 1. Click "OK"
 
 ![image](https://user-images.githubusercontent.com/36075173/82912213-19b89400-9f6d-11ea-8799-3fbac6aaffed.png)
+
+### Insert a virtual component from ERP
+
+1. Open/Focus the assembly in Inventor
+1. Open the Data Standard dialog
+1. Click on "Insert Virtual Component..."
+1. Click "Search..."
+1. Select the needed ERP item
+1. Click "OK"
+1. Then, a virtual component is added to the assembly
+
+### Insert a virtual component from ERP
+
+1. Open/Focus the part in Inventor
+1. Open the Data Standard dialog
+1. Click on "Insert Raw Material..."
+1. Click "Search..."
+1. Select the needed ERP item
+1. Click "OK"
+1. Then, the raw materials iProperties are filled from ERP
