@@ -20,6 +20,9 @@
 ------------------
 
 + [[Installation|Client-Installation]]
+  + [[Configuration|Client-Configuration]]
++ [[powerEvents restrictions|powerEvents-restrictions]]
++ [[PDF Export|PDF-Export]]
 + [[Vault Creation|Client-Creation]]
 + [[Inventor Creation|Creation-Inventor]]
 + [[Vault Search|Client-Search]]
