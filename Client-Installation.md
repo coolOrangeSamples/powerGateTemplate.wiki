@@ -12,7 +12,7 @@
   + [Installation Guide](https://www.coolorange.com/wiki/doku.php?id=powergate:installation)
 + [powerEvents v21 for Vault 2021](http://download.coolorange.com/)
   + [Installation Guide](https://www.coolorange.com/wiki/doku.php?id=powergate:installation)
-+ [powerVault v21 for Vault 2021 ](http://download.coolorange.com/) :(automatically installed with powerEvents)_
++ [powerVault v21 for Vault 2021 ](http://download.coolorange.com/) _(automatically installed with powerEvents)_
   + [Installation Guide](https://www.coolorange.com/wiki/doku.php?id=powergate:installation)
 
 ## Installing the customization
