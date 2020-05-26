@@ -1,18 +1,44 @@
-## Inventor {ERP} Integration
+## Inventor create workflow
 
-### Creation
+Here we will show you:
+1. How to create a simple assembly with Inventor
+1. Create new ERP items
+1. Insert a virtual component from ERP
+1. Insert a raw material from ERP
 
-After calling the Data Standard Dialog, it is possible to create a new article in the tab "{ERP} article" if it does not exist:
+### Open integration with Datastandard
 
-![NEW](https://user-images.githubusercontent.com/36075173/54995287-b036a180-4fc6-11e9-813e-d8773abaa8b6.png)
+1. Create a new IAM file with Inventor
+1. Click in the ribbon "Data Standard -> Save"
 
-After the creation the number is written into the iProperty `Stock Number` _(`Stock Number`)_.
+![image](https://user-images.githubusercontent.com/36075173/82910240-af065900-9f6a-11ea-8100-96310845322b.png)
 
-### Display of existing articles
+### Important: Select the right category
 
-![ANZEIGE](https://user-images.githubusercontent.com/36075173/54995468-158a9280-4fc7-11e9-8b97-43896eeca176.png)
+First, in the Data Standard dialog you need to select the Vault Category:
++ The ERP integration from coolOrange uses certain iProperties/Vault UDPs
++ The selected category must show on the right side those properties, otherwise, the integration can **NOT** write back other properties then shown on the right side
 
+### Create an ERP item for the assembly
 
-It is checked through the `stock number` whether this article is available:
+1. Click on "ERP Item..."
+1. The "ERP: Create Material" dialog will appear
+1. Fill in all the required data
+1. Hit the "Create" Button
+1. When successfully, the iProperties are filled
+1. Click "OK"
 
-![Bestandsnummer](https://user-images.githubusercontent.com/36075173/54995208-7d8ca900-4fc6-11e9-932d-c2d3a99dd798.png)
+![image](https://user-images.githubusercontent.com/36075173/82911969-ce05ea80-9f6c-11ea-8993-2089886ffa2a.png)
+
+### Place an existing part and link to an existing ERP item
+
+1. Place an existing part in Inventor
+1. Open the Data Standard dialog
+1. Click on "ERP Item..."
+1. The "ERP: Create Material" dialog will appear
+1. Click on the button "Link..."
+1. Click "Search..."
+1. Select the needed ERP item
+1. Click "OK"
+
+![image](https://user-images.githubusercontent.com/36075173/82912213-19b89400-9f6d-11ea-8799-3fbac6aaffed.png)
