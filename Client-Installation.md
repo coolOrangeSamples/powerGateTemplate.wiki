@@ -10,7 +10,9 @@
 + Autodesk Datastandard for Inventor {YEAR}
 + [powerGate v20](http://download.coolorange.com/)
   + [Installation Guide](https://www.coolorange.com/wiki/doku.php?id=powergate:installation)
-+ [powerVault v20 for Vault 2019](http://download.coolorange.com/)
++ [powerEvents v21 for Vault 2021](http://download.coolorange.com/)
+  + [Installation Guide](https://www.coolorange.com/wiki/doku.php?id=powergate:installation)
++ [powerVault v21 for Vault 2021 ](http://download.coolorange.com/) :(automatically installed with powerEvents)_
   + [Installation Guide](https://www.coolorange.com/wiki/doku.php?id=powergate:installation)
 
 ## Installing the customization
