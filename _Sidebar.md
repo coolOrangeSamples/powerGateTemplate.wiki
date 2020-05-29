@@ -35,7 +35,7 @@
 powerJobs
 ------------------
 
-+ [[Installation|Client-Installation]]
++ [[Installation|Jobs-Installation]]
 + [[PDF Export|PDF-Export]]
 + [[Logging|Jobs-Logging]]
 
