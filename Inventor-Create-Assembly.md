@@ -31,7 +31,7 @@ First, in the Data Standard dialog you need to select the Vault Category:
 
 ![image](https://user-images.githubusercontent.com/36075173/82911969-ce05ea80-9f6c-11ea-8993-2089886ffa2a.png)
 
-### Place an existing part and link to an existing ERP item
+### Place an existing vault part and link to an existing ERP item
 
 1. Place an existing part in Inventor
 1. Open the Data Standard dialog
@@ -54,7 +54,7 @@ First, in the Data Standard dialog you need to select the Vault Category:
 1. Click "OK"
 1. Then, a virtual component is added to the assembly
 
-### Insert a virtual component from ERP
+### Insert a raw material from ERP
 
 1. Open/Focus the part in Inventor
 1. Open the Data Standard dialog
