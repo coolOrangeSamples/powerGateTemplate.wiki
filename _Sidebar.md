@@ -29,8 +29,9 @@
   + [[Update ERP items|Vault-Update]]
   + [[Restrict release|powerEvents-restrictions]]
   + [[PDF Export|PDF-Export]]
-  + [[Vault Search|Client-Search]]
   + [[BOM Workflow|Client-BOM]]
++ [[ERP Item Mapping|ERP-Item-Mapping]]
++ [[ERP BOM Mapping|ERP-BOM-Mapping]]
 + [[Logging|Client-Logging]]
 
 <img src="https://user-images.githubusercontent.com/36075173/46519891-55738700-c87a-11e8-942e-04c7412ae5e0.png" height="35" width="35" alt="powerGateServer Logo" align="left">powerJobs
