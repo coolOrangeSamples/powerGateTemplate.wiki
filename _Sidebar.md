@@ -21,10 +21,9 @@
 
 + [[Installation|Client-Installation]]
   + [[Configuration|Client-Configuration]]
-+ [[Inventor Workflows|Creation-Inventor]]
++ Inventor Workflows
   + [[Create new assembly|Inventor-Create-Assembly]]
   + [[Change assembly|Inventor-Change-Assembly]]
-  + [[Inventor Search|Search-Inventor]]
 + [[Vault Workflows|Client-Creation]]
   + [[Restrict release|powerEvents-restrictions]]
   + [[PDF Export|PDF-Export]]
