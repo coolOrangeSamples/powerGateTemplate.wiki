@@ -2,7 +2,7 @@
 
 Here we will show you:
 1. How to create a simple assembly with Inventor
-1. Create new ERP item for the assembly
+1. Create a new ERP item for the assembly
 1. Link an existing ERP item to a sub-part
 1. Insert a virtual component from ERP
 1. Insert a raw material from ERP
