@@ -1,46 +1,30 @@
-# {ERP} Article Creation
+## Vault create workflow
 
-If an item is not available in the ERP, the _Number_ and _Decsription_ variables of the selected Vault file are automatically filled into the fields of the _ERP Item_ tab (see below the mapping). The creation mask looks like this:
+Here we will show you how to:
+1. Create a new ERP item for the model
+1. Link an existing ERP item to a part
 
-![create_items](https://user-images.githubusercontent.com/36075173/51395009-022cf800-1b3c-11e9-8ba7-fc7dec10b8a7.png)
+### Create an ERP item for the vault file
 
-### Successful creation
+1. Click on a file in Vault
+1. Click on the tab "ERP Item"
+1. The "ERP: Create Material" dialog will appear
+1. Fill in all the required data
+1. Hit the "Create" Button
+1. When successfully, the Vault UDP's are filled
+1. Click "OK"
 
-![created_file](https://user-images.githubusercontent.com/36075173/51520930-54646680-1e25-11e9-9ee6-da28c7bf6ee4.png)
-
-# {ERP} Article Update
-
-If an element is already available in the ERP, you can change the variables in the fields of the `ERP Item` tab:
-
-_Add update photo_
-
-### Successful Update
-
-
-# Vault Article Mapping
-
-## Items
-
-For the items in Vault there is the following mapping:
-
-| Creation mask | Read-Only | Vault Property | {ERP} Property |
-| - | - | - | - |
-| Number | true | `_Number` | `ItemCode` |
-| Description | false | `_Description` | ` User_Text` |
-| Unit of Measure | false | `_Description` | `BaseUnitName` |
+![image](https://user-images.githubusercontent.com/36075173/83260504-3564aa00-a1ba-11ea-9a30-0c4926b34aa2.png)
 
 
-## Files
+### Link an existing ERP item to a part
 
-For the files in Vault there is the following mapping:
+1. Click on a file in Vault
+1. Click on the tab "ERP Item"
+1. The "ERP: Create Material" dialog will appear
+1. Click on the button "Link..."
+1. Click "Search..."
+1. Select the needed ERP item
+1. Click "OK"
 
-| Creation mask | Read-Only | Vault Property | {ERP} Property |
-| - | - | - | - |
-| Number | true | `_Number` | `ItemCode` |
-| Description | false | `_Description` | ` User_Text` |
-| Unit of Measure | true | `_Units` | `BaseUnitName` |
-
-_**Important Remarks**_: 
-+ For both creation and update, the manually inserted values in the mask have priority to the Vault values of the mapped UDPs. That is, the `ERP Item` is fed initially with the Vault existing values, but the finally transferred values will be the user modified ones.
-
-+ For both creation and update (only from `ERP Item`, not BOM Window), the transferred properties to the ERP System will be also updated in Vault.  
+![image](https://user-images.githubusercontent.com/36075173/82912213-19b89400-9f6d-11ea-8799-3fbac6aaffed.png)
