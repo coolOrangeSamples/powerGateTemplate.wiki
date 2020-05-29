@@ -32,6 +32,12 @@
   + [[BOM Workflow|Client-BOM]]
 + [[Logging|Client-Logging]]
 
+powerJobs
+------------------
+
++ [[Installation|Client-Installation]]
++ [[PDF Export|PDF-Export]]
++ [[Logging|Jobs-Logging]]
 
 <img src="https://user-images.githubusercontent.com/36075173/46519891-55738700-c87a-11e8-942e-04c7412ae5e0.png" height="35" width="35" alt="powerGateServer Logo" align="left"> ERP Server Plugin
 ------------------
