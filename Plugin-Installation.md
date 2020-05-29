@@ -26,7 +26,8 @@ The latest version of the installer _([MSI file](https://docs.microsoft.com/en-u
 
 Install locations:
 + The powerGateServer Plugin will be installed to: `C:\ProgramData\coolOrange\powerGateServer\Plugins`
-
++ Logging configuration file is overriden: "C:\Program Files\coolOrange\powerGateServer\powerGateServer.log4net"
+  + Attention when uninstall plugin this file will be deleted.
 
 ### Updates
 
