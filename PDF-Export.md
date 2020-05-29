@@ -2,7 +2,7 @@
 
 ### When ?
 
-When a drawing (idw, dwg) is changed to a Vault status which is marked as a "Released" state then a PDF job is triggered.
+When a drawing (idw, dwg) is changed to a Vault status which is marked as a "Released" state then a PDF job is triggered by powerEvents.
 
 ### What ?
 
