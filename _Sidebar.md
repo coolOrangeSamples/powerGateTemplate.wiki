@@ -29,7 +29,7 @@
   + [[Update ERP items|Vault-Update]]
   + [[Restrict release|powerEvents-restrictions]]
   + [[PDF Export|PDF-Export]]
-  + [[BOM Workflow|Client-BOM]]
+  + [[BOM Workflow|BOM Workflow]]
 + [[ERP Item Mapping|ERP-Item-Mapping]]
 + [[ERP BOM Mapping|ERP-BOM-Mapping]]
 + [[Logging|Client-Logging]]
