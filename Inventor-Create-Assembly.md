@@ -26,7 +26,7 @@ First, in the Data Standard dialog you need to select the Vault Category:
 1. The "ERP: Create Material" dialog will appear
 1. Fill in all the required data
 1. Hit the "Create" Button
-1. When successfully, the iProperties are filled
+1. When successfully, [the iProperties are filled](https://github.com/coolOrangeLabs/powerGateTemplate/wiki/ERP-Item-Mapping)
 1. Click "OK"
 
 ![image](https://user-images.githubusercontent.com/36075173/82911969-ce05ea80-9f6c-11ea-8993-2089886ffa2a.png)
@@ -41,6 +41,7 @@ First, in the Data Standard dialog you need to select the Vault Category:
 1. Click "Search..."
 1. Select the needed ERP item
 1. Click "OK"
+1. The [iProperties are filled](https://github.com/coolOrangeLabs/powerGateTemplate/wiki/ERP-Item-Mapping)
 
 ![image](https://user-images.githubusercontent.com/36075173/82912213-19b89400-9f6d-11ea-8799-3fbac6aaffed.png)
 
@@ -62,4 +63,4 @@ First, in the Data Standard dialog you need to select the Vault Category:
 1. Click "Search..."
 1. Select the needed ERP item
 1. Click "OK"
-1. Then, the raw materials iProperties are filled from ERP
+1. Then, [the raw materials iProperties are filled from ERP](https://github.com/coolOrangeLabs/powerGateTemplate/wiki/ERP-Item-Mapping)
