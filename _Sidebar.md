@@ -24,7 +24,9 @@
 + Inventor Workflows
   + [[Create new assembly|Inventor-Create-Assembly]]
   + [[Change assembly|Inventor-Change-Assembly]]
-+ [[Vault Workflows|Client-Creation]]
++ Vault Workflows
+  + [[Create and link ERP items|Vault-Create]]
+  + [[Update ERP items|Vault-Update]]
   + [[Restrict release|powerEvents-restrictions]]
   + [[PDF Export|PDF-Export]]
   + [[Vault Search|Client-Search]]
