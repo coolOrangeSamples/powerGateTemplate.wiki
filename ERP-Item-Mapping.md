@@ -10,5 +10,5 @@ Blocked | |  | IsBlocked | IsBlocked| Not saved in Vault/Inventor
 Weight | |  | Weight| Weight| Not saved in Vault/Inventor
 Storage Area / Shelf | |  | Shelf| Shelf| Not saved in Vault/Inventor
 Dimensions | |  | Dimensions| Dimensions| Not saved in Vault/Inventor
-- | Raw Material | Raw Material| | | Inventor: Used when click "Insert raw material.." </br > Vault: Used in BomDialog
-- | Raw Quantity| Raw Quantity| | | Inventor: Used when click "Insert raw material.." </br > Vault: Used in BomDialog
+/ | Raw Material | Raw Material| | | Inventor: Used when click "Insert raw material.." </br > Vault: Used in BomDialog
+/ | Raw Quantity| Raw Quantity| | | Inventor: Used when click "Insert raw material.." </br > Vault: Used in BomDialog
