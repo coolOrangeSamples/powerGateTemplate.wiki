@@ -11,7 +11,7 @@ Here we will show you how to:
 1. The "ERP: Create Material" dialog will appear
 1. Fill in all the required data
 1. Hit the "Create" Button
-1. When successfully, the Vault UDP's are filled
+1. When successfully, [the Vault UDP's are filled](https://github.com/coolOrangeLabs/powerGateTemplate/wiki/ERP-Item-Mapping)
 1. Click "OK"
 
 ![image](https://user-images.githubusercontent.com/36075173/83260504-3564aa00-a1ba-11ea-9a30-0c4926b34aa2.png)
@@ -26,5 +26,6 @@ Here we will show you how to:
 1. Click "Search..."
 1. Select the needed ERP item
 1. Click "OK"
+1. [The vault udps are filled](https://github.com/coolOrangeLabs/powerGateTemplate/wiki/ERP-Item-Mapping)
 
 ![image](https://user-images.githubusercontent.com/36075173/82912213-19b89400-9f6d-11ea-8799-3fbac6aaffed.png)
