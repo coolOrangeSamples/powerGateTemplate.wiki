@@ -7,7 +7,7 @@ Here we will show you:
 1. Insert a virtual component from ERP
 1. Insert a raw material from ERP
 
-### Open integration with Datastandard
+### Open the ERP integration with Datastandard
 
 1. Create a new IAM file with Inventor
 1. Click in the ribbon "Data Standard -> Save"
