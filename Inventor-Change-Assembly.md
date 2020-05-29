@@ -3,7 +3,7 @@
 Here we will show you:
 1. How to update the assembly's ERP item with Inventor
 1. Change the BOM quantity
-   1. Read here for the full details about the BOM Workflow
+   1. [Read here for the full details about the BOM Workflow](https://github.com/coolOrangeLabs/powerGateTemplate/wiki/BOM-Workflow)
 
 ### Open the ERP integration with Datastandard
 
@@ -27,7 +27,7 @@ Here we will show you:
 
 ### Change the BOM quantity
 
-_Read here for the full details about the BOM Workflow_
+_[Read here for the full details about the BOM Workflow](https://github.com/coolOrangeLabs/powerGateTemplate/wiki/BOM-Workflow)_
 
 1. Open the assembly with Inventor
 1. Click in the ribbon on "Manage"
