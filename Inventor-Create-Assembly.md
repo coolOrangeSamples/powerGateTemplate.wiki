@@ -6,6 +6,7 @@ Here we will show you:
 1. Link an existing ERP item to a sub-part
 1. Insert a virtual component from ERP
 1. Insert a raw material from ERP
+1. [Read here for the BOM Workflow](https://github.com/coolOrangeLabs/powerGateTemplate/wiki/BOM-Workflow)
 
 ### Open the ERP integration with Datastandard
 
