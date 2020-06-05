@@ -3,8 +3,8 @@
 ## Preparation
 
 - collecting of the following resources/information
-  - access to a test environment [#1 Setup test environment](https://github.com/coolOrangeProjects/repo_name/issues/1)
-  - prepare sample assemblies on the test environment [#2 prepare sample assemblies](https://github.com/coolOrangeProjects/repo_name/issues/2)
+  - access to a test environment [#1 Setup test environment](https://github.com/coolOrangeProjects/{REPO_NAME}/issues/1)
+  - prepare sample assemblies on the test environment [#2 prepare sample assemblies](https://github.com/coolOrangeProjects/{REPO_NAME}/issues/2)
   - web services (or similar technology) of ERP system (documentation, sample call of functions)
 
 ## Specification
