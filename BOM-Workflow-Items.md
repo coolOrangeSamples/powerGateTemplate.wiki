@@ -14,7 +14,7 @@ Here we will show you how to:
 1. The "ERP: Bill of Material" dialog will appear
 1. Hit the "BOM Transfer.." Button
 1. The [BOM Dialog](https://www.coolorange.com/wiki/doku.php?id=powergate:bom_window) will show the Inventor structured BOM
-1. Click on the "Items" tab
+1. **Click on the "Items" tab**
 1. Click on "Check" to verify if all items are in the correct state for using it in the ERP BOM
 1. If items are on "Error" state, then hover with the mouse on the error icon and fix it manually
 
