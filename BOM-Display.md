@@ -11,3 +11,4 @@ Here we will show you how to:
 1. Click on the tab "ERP BOM"
 1. It will display live the ERP BOM if one exists for this Assembly
 
+![image](https://user-images.githubusercontent.com/36075173/84385533-09045100-abf0-11ea-84b0-5e1911277094.png)
