@@ -23,44 +23,39 @@ Important to read first:
 
 For the [[BOMS mapping, see here.|ERP-BOM-Mapping]]
 
-
 #### Bom rows
 
-`Different` is displayed if the following properties are different:
-+ Quantity
-
-`Error` is displayed if:
-+ No ERP item is linked.
+| State| When |
+| - | - |
+| Different | Quantity is different |
+| Remove | The ERP row exists only in ERP but was deleted in the Vault BOM |
+| Error | No ERP item is linked |
 
 #### Bom headers
 
-`Different` is displayed if:
-+ Any sub row has a modification.
-
-`Remove` is displayed if:
-+ The ERP row exists only in ERP but was deleted in the Vault BOM
-
-`Error` is displayed if :
-+ Any sub row has a no ERP item linked.
+| State| When |
+| - | - |
+| Different | Any sub row has a modification |
+| Error | Any sub row has a no ERP item linked |
 
 Solving an `Error`:
 1. Hover with the mouse over the error icon
 1. Read the tooltip message
 1. Fix manually, for instance, set mandatory Vault UDPs
 
-#### Example after pressing "Check".
-![check_items](https://user-images.githubusercontent.com/36075173/51521881-33e9db80-1e28-11e9-9d16-913d630970cd.png)
+
 
 ### Fix all situations of the item
 
 #### Requirments:
 
-+ Check of items was executed
-+ No items on `Error`
++ Check of BOMs was executed
++ No BOMs on `Error`
 
-1. After verifying all items of the BOM _(above steps)_
-1. Click on "Transfer" to fix the states in "New" and "Different" automatically
-1. If everything is green on `Identical` then the items are ready for [[transferring its BOM|BOM-Workflow-Items]]
+1. After verifying all BOMs _(above steps)_
+1. Click on "Transfer" to fix the states in "New", "Remove" and "Different" automatically
+1. If everything is green on `Identical` then the BOM is successfully deployed to ERP
+1. You can display the current [[ERP BOM inside Vault|BOM-Display]]
 
 Items with the state:
 + `New` are transferred with the [[items mapping, see here.|ERP-Item-Mapping]]
