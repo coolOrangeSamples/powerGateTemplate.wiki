@@ -31,7 +31,7 @@
   + [[Update ERP items|Vault-Update]]
   + [[Restrict release|powerEvents-restrictions]]
   + [[PDF Export|PDF-Export]]
-  + [[BOM display|BOM-Display]]
+  + [[BOM Display|BOM-Display]]
 + [[BOM transfer Workflow|BOM Workflow]]
   + [[BOM Workflow: Items|BOM Workflow-Items]]
   + [[BOM Workflow: Boms|BOM Workflow-Boms]]
