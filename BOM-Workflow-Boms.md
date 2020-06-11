@@ -44,8 +44,7 @@ Solving an `Error`:
 1. Fix manually, for instance, set mandatory Vault UDPs
 
 
-
-### Fix all situations of the item
+### Transfer the Inventor BOM to ERP
 
 #### Requirments:
 
