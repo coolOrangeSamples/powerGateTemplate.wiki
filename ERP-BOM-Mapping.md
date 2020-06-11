@@ -5,14 +5,17 @@ powerGate mask | Vault UDP| Inventor iProperty | Plugin field | API field | Note
 -- | -- | -- | -- | -- | --
 Number | Part Number | Part Number| Number | Number| 
 Description | Description| Description | Description |Description| 
-/ | Raw Material | Raw Material| | | Inventor: Used when click "Insert raw material.." </br > Vault: Used in BomDialog
-/ | Raw Quantity| Raw Quantity| | | Inventor: Used when click "Insert raw material.." </br > Vault: Used in BomDialog
+State| State| State| State|State| 
+UnitOfMeasure| UnitOfMeasure| UnitOfMeasure| UnitOfMeasure|UnitOfMeasure| 
+ModifiedDate| ModifiedDate| ModifiedDate| ModifiedDate|ModifiedDate|  This is a Date Field, Format DD/MM/YYYY
 
 ## Bom Row
 
 powerGate mask | Vault UDP| Inventor iProperty | Plugin field | API field | Notes|
 -- | -- | -- | -- | -- | --
-Number | Part Number | Part Number| Number | Number| 
+Not displayed | Part Number of the parent| Part Number of the parent| ParentNumber| ParentNumber| 
+Number | Part Number | Part Number| ChildNumber| ChildNumber| 
+Description | Description| Description | Description |Description| 
 Description | Description| Description | Description |Description| 
 / | Raw Material | Raw Material| | | Inventor: Used when click "Insert raw material.." </br > Vault: Used in BomDialog
 / | Raw Quantity| Raw Quantity| | | Inventor: Used when click "Insert raw material.." </br > Vault: Used in BomDialog
