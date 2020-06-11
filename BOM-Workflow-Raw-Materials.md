@@ -2,9 +2,11 @@
 
 Here we will show you:
 1. [[Set raw material in Inventor|Inventor-Create-Assembly#insert-a-raw-material-from-erp]]
-2. Load in BOM dialog
-3. The [[items workflow|BOM-Workflow-Items]] will handle it as a normal item
-4. The [[boms workflow|BOM-Workflow-Boms]] will handle it as a normal row
+1. Load in BOM dialog
+1. The [[items workflow|BOM-Workflow-Items]] will handle it as a normal item
+   1. Different [[mapping|ERP-BOM-Mapping#raw-materials]]
+1. The [[boms workflow|BOM-Workflow-Boms]] will handle it as a normal row
+   1. Different [[mapping|ERP-BOM-Mapping#raw-materials]]
 
 ### Load in BOM dialog
 
