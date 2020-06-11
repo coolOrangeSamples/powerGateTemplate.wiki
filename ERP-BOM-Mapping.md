@@ -23,6 +23,7 @@ ModifiedDate| ModifiedDate| ModifiedDate| ModifiedDate|ModifiedDate|  This is a 
 
 ## Raw materials
 
-
+powerGate mask | Vault UDP| Inventor iProperty | Plugin field | API field | Notes|
+-- | -- | -- | -- | -- | --
 / | Raw Material | Raw Material| | | Inventor: Used when click "Insert raw material.." </br > Vault: Used in BomDialog
 / | Raw Quantity| Raw Quantity| | | Inventor: Used when click "Insert raw material.." </br > Vault: Used in BomDialog
