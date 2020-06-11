@@ -60,8 +60,6 @@
 #### Developers
 
 + [[ERP Connection|ERP-Connection]]
-  + [[ERP Speciality|ERP-Speciality]]
-  + [[ERP Mapping|ERP-Mapping]]
 + [[ERP Client Manual|ERP-Client]]
   
   
