@@ -60,3 +60,6 @@ Items with the state:
 + `New` are transferred with the [[items mapping, see here.|ERP-Item-Mapping]]
 + `Different` are updated with the following properties:
   + Description
+
+![image](https://user-images.githubusercontent.com/36075173/84385257-9004f980-abef-11ea-98c8-1119900b1fcb.png)
+
