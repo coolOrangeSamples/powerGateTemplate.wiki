@@ -10,4 +10,7 @@ Here we will show you:
 
 ### Load in BOM dialog
 
-This dialog is a standard of our coolOrange product powerGate and the [official documentation can be found here](https://www.coolorange.com/wiki/doku.php?id=powergate:bom_window)
++ The part will become a new BOM header
++ The raw material will become a sub row in the new BOM of the part (ipt)
+
+![image](https://user-images.githubusercontent.com/36075173/84388559-196afa80-abf5-11ea-86f1-d419c70e82a3.png)
