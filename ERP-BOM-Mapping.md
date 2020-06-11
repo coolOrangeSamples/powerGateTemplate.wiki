@@ -24,7 +24,12 @@ ModifiedDate| ModifiedDate| ModifiedDate| ModifiedDate|ModifiedDate|  This is a 
 
 ## Raw materials
 
+Raw materials are [[inserted from Inventor|Inventor-Create-Assembly#insert-a-raw-material-from-erp]] for a part _(ipt file)_.
+In ERP this raw material is transferred in an own BOM where:
++ The part is the BOM header
++ The raw material is the only BOM row and the `Position` is always set to 1
+
 powerGate mask | Vault UDP| Inventor iProperty | Plugin field | API field | Notes|
 -- | -- | -- | -- | -- | --
-/ | Raw Material | Raw Material| | | Inventor: Used when click "Insert raw material.." </br > Vault: Used in BomDialog
-/ | Raw Quantity| Raw Quantity| | | Inventor: Used when click "Insert raw material.." </br > Vault: Used in BomDialog
+Number | Raw Material | Raw Material| Number | Number | [[Inserted from Inventor|Inventor-Create-Assembly#insert-a-raw-material-from-erp]]
+Quantity | Raw Quantity| Raw Quantity| Quantity | Quantity | [[Inserted from Inventor|Inventor-Create-Assembly#insert-a-raw-material-from-erp]]
