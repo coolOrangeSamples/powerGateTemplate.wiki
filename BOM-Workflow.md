@@ -17,10 +17,13 @@ The basics:
 ### Explaination
 
 For Vault **files**:
-+ the Inventor **structured** BOM is transferred to the ERP with consideration of the 'phantom', 'reference', 'purchase' and 'Inseparable' parts
++ The Inventor **structured** BOM is transferred to the ERP with consideration of the 'phantom', 'reference', 'purchase' and 'Inseparable' parts
++ AutoCAD BOMs are very limtited:
+  + Only without XRefs
+  + The BOM Properties must be named the same as in Inventor
 
 For Vault **items**:
-+ the article BOM is used and transferred to the ERP with consideration of switched off/deactivated rows.
++ The article BOM is used and transferred to the ERP with consideration of switched off/deactivated rows.
 Questions
 
 ### powerGate BOM Dialog
