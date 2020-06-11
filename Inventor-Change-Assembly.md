@@ -27,8 +27,6 @@ Here we will show you:
 
 ### Change the BOM quantity
 
-_[Read here for the full details about the BOM Workflow](https://github.com/coolOrangeLabs/powerGateTemplate/wiki/BOM-Workflow)_
-
 1. Open the assembly with Inventor
 1. Click in the ribbon on "Manage"
 1. Click on "Bill of Materials"
@@ -36,4 +34,4 @@ _[Read here for the full details about the BOM Workflow](https://github.com/cool
 1. Change the quantity of a position row
 1. Save and close BOM
 1. Checkin the assembly to vault
-1. Start the BOM Workflow in Vault
+1. Start the [[BOM Workflow in Vault|BOM-Workflow]]
