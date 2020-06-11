@@ -15,6 +15,7 @@
 ### Customer Information
 
 + [[Test Environment|Testenvironment]]
++ [[Documents|Documents]]
 
 <img src="https://user-images.githubusercontent.com/36075173/48217750-8159bf00-e388-11e8-88c5-7571ccbdb187.png" height="35" width="35" alt="powerGateServer Logo" align="left"> powerGate Client
 ------------------
