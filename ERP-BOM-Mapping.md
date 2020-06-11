@@ -31,5 +31,5 @@ In ERP this raw material is transferred in an own BOM where:
 
 powerGate mask | Vault UDP| Inventor iProperty | Plugin field | API field | Notes|
 -- | -- | -- | -- | -- | --
-Number | Raw Material | Raw Material| Number | Number | [[Inserted from Inventor|Inventor-Create-Assembly#insert-a-raw-material-from-erp]]
-Quantity | Raw Quantity| Raw Quantity| Quantity | Quantity | [[Inserted from Inventor|Inventor-Create-Assembly#insert-a-raw-material-from-erp]]
+Number | Raw Number| Raw_Number| Number | Number | [[Inserted from Inventor|Inventor-Create-Assembly#insert-a-raw-material-from-erp]]
+Quantity | Raw Quantity| Raw_Quantity| Quantity | Quantity | [[Inserted from Inventor|Inventor-Create-Assembly#insert-a-raw-material-from-erp]]
