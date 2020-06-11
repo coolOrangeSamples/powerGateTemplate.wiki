@@ -21,6 +21,8 @@ First, in the Data Standard dialog you need to select the Vault Category:
 + The ERP integration from coolOrange uses certain iProperties/Vault UDPs
 + The selected category must show on the right side those properties, otherwise, the integration can **NOT** write back other properties then shown on the right side
 
+![image](https://user-images.githubusercontent.com/36075173/84364125-fb3ed380-abcf-11ea-85f0-b158b0ee8755.png)
+
 ### Create an ERP item for the assembly
 
 1. Click on "ERP Item..."
