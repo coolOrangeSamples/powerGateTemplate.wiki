@@ -11,6 +11,7 @@
 - [[Contacts|Contacts]]
 - [[Meeting Notes|Meetingnotes]]
 - [[Budget OverView|ProjectBudget]]
+- [[Licenses|Licenses]]
 
 ### Customer Information
 
