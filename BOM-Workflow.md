@@ -7,8 +7,11 @@ Here we will show you how to:
 
 ### Requirments
 
-For Vault files, the Inventor **structured** BOM is transferred to the ERP with consideration of the 'phantom', 'reference', 'purchase' and 'Inseparable' parts
-For Vault items the article BOM is used and transferred to the ERP with consideration of switched off/deactivated rows.
+For Vault files:
++ the Inventor **structured** BOM is transferred to the ERP with consideration of the 'phantom', 'reference', 'purchase' and 'Inseparable' parts
+
+For Vault items:
++ the article BOM is used and transferred to the ERP with consideration of switched off/deactivated rows.
 Questions
 
 ### powerGate BOM Dialog
