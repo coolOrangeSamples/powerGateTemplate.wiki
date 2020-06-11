@@ -1,31 +1,47 @@
-# Bill of material workflow: Items
-
+# Bill of material workflow: Boms
 
 Here we will show you how to:
-1. Verify all items included in the BOM
-1. Fix all situations of the item
+1. Verify the BOM
+1. Transfer the BOM
 
-**First, read the [[basics|BOM-Workflow]]!**
+## Requirments
 
-## Verify all items included in the BOM
+Important to read first:
+1. The [[basics|BOM-Workflow]]
+1. The [[item workflow for the BOM|BOM-Workflow-Items]]
+
+## Verify the BOM
 
 1. Click on an assembly in Vault
 1. Click on the tab "ERP BOM"
 1. The "ERP: Bill of Material" dialog will appear
 1. Hit the "BOM Transfer.." Button
 1. The [BOM Dialog](https://www.coolorange.com/wiki/doku.php?id=powergate:bom_window) will show the Inventor structured BOM
-1. Click on the "Items" tab
-1. Click on "Check" to verify if all items are in the correct state for using it in the ERP BOM
-1. If items are on "Error" state, then hover with the mouse on the error icon and fix it manually
+1. **Click on the "Boms" tab**
+1. Click on "Check" to verify if all BOM headers and BOM rows
+1. If BOM rows are on "Error" state, then hover with the mouse on the error icon and fix it manually
 
-For the [[items mapping, see here.|ERP-Item-Mapping]]
+For the [[BOMS mapping, see here.|ERP-BOM-Mapping]]
+
+
+#### Bom rows
 
 `Different` is displayed if the following properties are different:
-+ Description
++ Quantity
 
-`Error` is displayed if the following properties are not set:
-+ ToDo1 from Template (needs to replaced in the project)
-+ ToDo2 from Template (needs to replaced in the project)
+`Error` is displayed if:
++ No ERP item is linked.
+
+#### Bom headers
+
+`Different` is displayed if:
++ Any sub row has a modification.
+
+`Remove` is displayed if:
++ The ERP row exists only in ERP but was deleted in the Vault BOM
+
+`Error` is displayed if :
++ Any sub row has a no ERP item linked.
 
 Solving an `Error`:
 1. Hover with the mouse over the error icon
