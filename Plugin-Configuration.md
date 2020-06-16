@@ -29,14 +29,14 @@ After you have changed the configuration file you must **restart the powerGateSe
 
 ``` XML
     <add key="SqlInstance" value="BMDTEST\BMD"/>
-    <add key="SqlDatabase" value="BMD_CAD_TEST"/>
-    <add key="SqlUsername" value="bmdreader"/>
-    <add key="SqlPassword" value="cad4inocon!."/>
+    <add key="SqlDatabase" value="coolOrange"/>
+    <add key="SqlUsername" value="Test"/>
+    <add key="SqlPassword" value="asdf"/>
 ```
 
 ### ERP Connection Information
 
 ``` XML
     <add key="BMD-IP" value="127.0.0.1"/>
-    <add key="BMD-Port" value="5008"/>
+    <add key="BMD-Port" value="5001"/>
 ```
