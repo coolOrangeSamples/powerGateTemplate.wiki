@@ -8,7 +8,5 @@ powerGate Server has already a standard Logging, [read here for more details](ht
 
 + Logs into the [EventLog](https://www.coolorange.com/wiki/doku.php?id=powergateserver:logging)
 + LogFile: `C:\Users\coolorange.VTP20-E-00\AppData\Local\coolOrange\Projects\ERP_Plugin-powergateServer.txt`
-+ Configure path inside following PowerShell file: _Vault.Custom\addinVault\powerGateinMain.ps1_
-   + `$global:loggingSettings.LogFile = Join-Path $env:LOCALAPPDATA "coolOrange\Pr
-
++ Configure path inside following file: `C:\Program Files\coolOrange\powerGateServer\powerGateServer.log4net`
 
