@@ -13,6 +13,15 @@
 - [[Budget OverView|ProjectBudget]]
 - [[Licenses|Licenses]]
 
+### Phases
+
++ [[Explanaiton|Phases-Explanaiton]]
+  + [Initialisation](https://github.com/coolOrangeLabs/powerGateTemplate/projects/1)
+  + [Configuration](https://github.com/coolOrangeLabs/powerGateTemplate/projects/2)
+  + [Integration](https://github.com/coolOrangeLabs/powerGateTemplate/projects/3)
+  + [Business logic](https://github.com/coolOrangeLabs/powerGateTemplate/projects/4)
+  + [After Go-Live](https://github.com/coolOrangeLabs/powerGateTemplate/projects/5)
+
 ### Customer Information
 
 + [[Test Environment|Testenvironment]]
