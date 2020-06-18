@@ -9,6 +9,8 @@ Go-Live relevant custom workflows what were defined in issue: https://github.com
 + TEMPLATE example: Number generation
 + TEMPLATE example: Validations
 + TEMPLATE example: ERP writing to Vault
++ TEMPLATE example: BOMs for orders/projects
++ TEMPLATE example: PDF and DXF styling
 
 
 ### What is not included?
