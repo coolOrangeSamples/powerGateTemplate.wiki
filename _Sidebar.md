@@ -15,7 +15,7 @@
 
 ### Phases
 
-+ [[Explanaiton|Phases-Explanaiton]]
++ [[Explanation|Phases-Explanation]]
   + [Initialisation - **Current**](https://github.com/coolOrangeLabs/powerGateTemplate/projects/1)
   + [Configuration](https://github.com/coolOrangeLabs/powerGateTemplate/projects/2)
   + [Integration](https://github.com/coolOrangeLabs/powerGateTemplate/projects/3)
