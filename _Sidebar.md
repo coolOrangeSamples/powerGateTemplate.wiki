@@ -20,7 +20,7 @@
   + [[Configuration|Configuration-Phase]]
   + [[Integration|Integration-Phase]]
   + [[Business logic|Business-logic-Phase]]
-  + [[Go-Live|GoLive-Phase]]
+  + [[Go-Live|GoLive-Phase]] - 31.12.2020
   + [[After Go-Live|After-GoLive-Phase]]
 
 ### Customer Information
