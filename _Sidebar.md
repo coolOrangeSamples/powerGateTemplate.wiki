@@ -17,6 +17,7 @@
 
 + [[Explanation|Phases-Explanation]]
   + [[Initialisation|Initialisation-Phase]] - **Current**
+  + [[Merging|Merging-Phase]]
   + [[Configuration|Configuration-Phase]]
   + [[Integration|Integration-Phase]]
   + [[Business logic|Business-logic-Phase]]
