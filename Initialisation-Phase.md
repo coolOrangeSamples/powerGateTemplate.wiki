@@ -22,3 +22,11 @@ When the project is ordered then we start here.
 ### What is **not** included?
 
 + Implementation
+
+### Finished
+
++ See https://github.com/coolOrangeLabs/powerGateTemplate/issues/112
+
+### Next phase
+
++ [[Configuration phase|Configuration-Phase]]
