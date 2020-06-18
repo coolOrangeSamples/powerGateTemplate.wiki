@@ -2,7 +2,7 @@
 
 + Deadline **31.12.2020**
 + Current overview: 
-+ Github project: 
++ Github project: https://github.com/coolOrangeLabs/powerGateTemplate/projects/6
 
 ### What is included?
 
