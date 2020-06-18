@@ -16,6 +16,10 @@ Go-Live relevant custom workflows what were defined in issue: https://github.com
 + After-Go-Live requirements
 + TEMPLATE example: The preview of the next number, since more effort and not big benefit and high risk of errors (events)
 
-#### Finished
+### Finished
 
 + coolOrange makes a DEMO presentation
+
+### Next phase
+
++ [[Go-Live phase|GoLive-Phase]]
