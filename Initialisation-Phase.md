@@ -29,4 +29,4 @@ When the project is ordered then we start here.
 
 ### Next phase
 
-+ [[Configuration phase|Configuration-Phase]]
++ [[Merging phase |Merging-Phase]]
