@@ -14,3 +14,8 @@ Depending on the answers for the issue above:
 ### What is **not** included?
 
 + New features
+
+
+### Next phase
+
++ [[Configuration phase |Configuration-Phase]]
