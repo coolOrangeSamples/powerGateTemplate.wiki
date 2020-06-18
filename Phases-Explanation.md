@@ -1,9 +1,11 @@
 # Introduction
 
-We split the powerGate Projects in multiple phases.
-This ensures that we control the project and we have different milestones and expectations for the customer and us.
+We split the powerGate Projects into multiple phases this ensures that:
++ We control the project 
++ We have different milestones 
++ Set specific expectations for the customer and us
 
-## Workflow
+## Explanation
 
 
 ### Before the project is ordered
