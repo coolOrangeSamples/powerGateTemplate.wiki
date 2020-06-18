@@ -30,3 +30,7 @@
 
 + coolOrange makes a DEMO presentation
 + New API requirements (new ERP fields) are communicated to the ERP Team
+
+### Next phase
+
++ [[Integration phase|Integration-Phase]]
