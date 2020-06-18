@@ -16,11 +16,12 @@
 ### Phases
 
 + [[Explanation|Phases-Explanation]]
-  + [Initialisation - **Current**](https://github.com/coolOrangeLabs/powerGateTemplate/projects/1)
-  + [Configuration](https://github.com/coolOrangeLabs/powerGateTemplate/projects/2)
-  + [Integration](https://github.com/coolOrangeLabs/powerGateTemplate/projects/3)
-  + [Business logic](https://github.com/coolOrangeLabs/powerGateTemplate/projects/4)
-  + [After Go-Live](https://github.com/coolOrangeLabs/powerGateTemplate/projects/5)
+  + [[Initialisation|Initialisation-Phase]] - **Current**
+  + [[Configuration|Configuration-Phase]]
+  + [[Integration|Integration-Phase]]
+  + [[Business logic|Business-logic-Phase]]
+  + [[Go-Live|GoLive-Phase]]
+  + [[After Go-Live|After-GoLive-Phase]]
 
 ### Customer Information
 
