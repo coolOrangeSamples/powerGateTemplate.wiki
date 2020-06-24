@@ -18,7 +18,7 @@ The basics:
 
 For Vault **files**:
 + The Inventor **structured** BOM is transferred to the ERP with consideration of the 'phantom', 'reference', 'purchase' and 'Inseparable' parts
-+ AutoCAD BOMs are very limtited:
++ AutoCAD BOMs are very limited:
   + Only without XRefs
   + The BOM Properties must be named the same as in Inventor
 
