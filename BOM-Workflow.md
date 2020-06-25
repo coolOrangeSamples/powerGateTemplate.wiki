@@ -29,3 +29,11 @@ Questions
 ### powerGate BOM Dialog
 
 This dialog is a standard of our coolOrange product powerGate and the [official documentation can be found here](https://www.coolorange.com/wiki/doku.php?id=powergate:bom_window)
+
+### Troubleshooting
+![error](https://user-images.githubusercontent.com/66059728/85734869-a20d8e80-b6fd-11ea-8ecf-15ebad74b8cd.png)
+
+If the BOM Dialog shows just the header with an error message like "check-out the file in Inventor and check it in again" then open the file in Inventor and go to the left. Right-click with the mouse on the iam and select check-out. Make sure all sub-parts are checked and check it in again.
+
+![inventor](https://user-images.githubusercontent.com/66059728/85734525-67a3f180-b6fd-11ea-8a96-f1a4a60905fb.png)
+
