@@ -1,8 +1,6 @@
 ## Details
 
-If we get a .Net DLL for the ERP API, then we have prepared an interface of what we required.
-
-### For the ERP Team
+_If we get a .Net DLL for the ERP API, then we have prepared an interface of what we required._
 
 Follow these steps to create your implementation of the interface:
 1. Create a new solution in Visual Studio, the new project should have followin settings:
@@ -12,8 +10,5 @@ Follow these steps to create your implementation of the interface:
 1. Reference the assembly powerGateServer.SDK ([download](https://github.com/coolOrangeLabs/powerGateTemplate/files/4831522/powerGateServer.SDK.zip))
 1. Copy the interface and required types into your project
    1. Look into [this folder](https://github.com/coolOrangeLabs/powerGateTemplate/tree/master/Files/powerGatePlugin/ErpServices/ErpManager/Interfaces) for all necessary files
-
-### For the coolOrange developer
-
-Here you will learn:
-1. ?
+1. Create your implementation of `IErpManager`
+1. **Very important:** Changes to the interface should be avoided, but if necessary purpose a new interface to coolOrange in order to approve it.
