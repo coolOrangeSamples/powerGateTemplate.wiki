@@ -70,6 +70,7 @@
 
 #### Developers
 
++ [[C# ERP API Interface|ERP-C#-API]]
 + [[ERP Connection|ERP-Connection]]
 + [[ERP Client Manual|ERP-Client]]
   
