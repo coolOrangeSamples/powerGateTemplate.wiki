@@ -7,14 +7,14 @@ Here we will show you:
 1. The [[items workflow|BOM-Workflow-Items]]
 1. The [[boms workflow|BOM-Workflow-Boms]]
 
-### Requirments
+### Requirements
 
 The basics:
 + The `structured` BOM must be enabled with Inventor inside the assemblies
 + It is very important the Vault files have been **checked-in with Inventor** in this way its guaranteed that the CAD BOM is fully stored in Vault!
   + Autoloader, Drag&Drop or other migrations can cause troubles!!
 
-### Explaination
+### Explanation
 
 For Vault **files**:
 + The Inventor **structured** BOM is transferred to the ERP with consideration of the 'phantom', 'reference', 'purchase' and 'Inseparable' parts
