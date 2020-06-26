@@ -6,6 +6,7 @@ Here we will show you:
 1. The powerGate BOM Dialog
 1. The [[items workflow|BOM-Workflow-Items]]
 1. The [[boms workflow|BOM-Workflow-Boms]]
+1. Troubleshooting
 
 ### Requirements
 
