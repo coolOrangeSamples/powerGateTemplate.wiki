@@ -5,6 +5,7 @@
 + Operating system: Windows 7, Windows 8.1, Windows 10
 + .Net Framework 4.7 or higher
 + Autodesk Client Vault Professional {YEAR} (includes JobProcessor)
++ Autodesk Inventor (has to be started after installation once to complete registration, otherwise powerJobs is not able to use Inventor)
 + [powerGate v20](http://download.coolorange.com/)
   + [Installation Guide](https://www.coolorange.com/wiki/doku.php?id=powergate:installation)
 + [powerJobs v21](http://download.coolorange.com/)
