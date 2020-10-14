@@ -8,7 +8,7 @@ The following settings can be easily configured on the server-side and therefore
 
 It's very easy to change the existing configuration file:
 + The configuration file is a [XML](https://en.wikipedia.org/wiki/XML) - document
-+ The file is located on the Machine after the [[ERP Integration Installation for the Server|Installation-Instruction]]
++ The file is located on the Machine after the [[ERP Integration Installation for the Server| Plugin Installation]]
   + Path: `C:\ProgramData\coolOrange\powerGateServer\Plugins\PLUGIN NAMEN EINFÜGEN\PLUGIN NAMEN EINFÜGEN.dll.config`
 
 ## Configure
