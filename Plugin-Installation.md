@@ -22,7 +22,7 @@ The latest version of the installer _([MSI file](https://docs.microsoft.com/en-u
 1. Download the installer as mentioned above
 1. Run the just downloaded setup
 1. **Important:** Restart the Windows Service "powerGateServer"
-1. Check the [[configuration of the installed Plugin|Server-Configuration]] and may adjust it
+1. Check the [[configuration of the installed Plugin| Plugin Configuration]] and may adjust it
 
 Install locations:
 + The powerGateServer Plugin will be installed to: `C:\ProgramData\coolOrange\powerGateServer\Plugins`
