@@ -20,3 +20,8 @@ If this does not solve the problem, try to stop the service, as described in the
    * user requires permissions to **listen** and **register** HTTP bindings
 
 * Make sure to have valid licenses on your systems. You can find it out by following the information in this [link](https://www.coolorange.com/wiki/doku.php?id=powergateserver:activation_and_trial_limitations).
+* Is the server machine reachable from a client? You can try to [ping](https://en.wikipedia.org/wiki/Ping_(networking_utility)) it from the client.
+* The debugging proxy server program "Fiddler" can block your outgoing traffic, if it is installed. The solution is simply, to start and quit fiddler. This resets the interference. Execute these steps on both the client and powerGateServer machine.
+* powerGate (client): By default, all the logs are stored in a logfile located in C:\Users\{USER}\AppData\Local\coolOrange\powerGate\Logs\powerGate.log and it contains only Warnings and Errors. Perhaps you can find backups of previous logfiles in this directory.
+
+  powerGateServer: [[Logging| Server Logging]]
