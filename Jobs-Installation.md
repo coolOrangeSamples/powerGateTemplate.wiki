@@ -22,14 +22,12 @@ The latest version of the installer _([MSI file](https://docs.microsoft.com/en-u
 ### Install
 
 1. download the installer `ErpServices_Jobs_X.X.XXXX_x64.msi` as described above
-1. execute the currently downloaded setup
+1. execute the downloaded setup
 1. **Important:** Restart Vault / Inventor
 
-PowerShell and XML files are installed under :
-+ `C:\ProgramData\Autodesk\Vault {YEAR}\Extensions\Datastandard\Vault.Custom`
-+ `C:\ProgramData\Autodesk\Vault {YEAR}\Extensions\Datastandard\CAD.Custom`
-+ `C:\ProgramData\coolOrange\powerGate`
-+ `C:\ProgramData\coolOrange\powerEvents`
+PowerShell Jobs and Modules are installed under:
++ `C:\ProgramData\coolOrange\powerJobs\Jobs`
++ `C:\ProgramData\coolOrange\powerJobs\Modules`
 
 ### Updates
 
@@ -39,4 +37,4 @@ To install a newer version, you can run the setup again and it will automaticall
 
 There are 2 ways to uninstall:
 + Run the same setup and select the "Remove" option in the window.
-+ In the _Control Panel -> Programs and Features_ find the software **"powerGate Standard - Client integration for Vault {YEAR}"** and press "Uninstall
++ In the _Control Panel -> Programs and Features_ find the software **"coolOrange ErpService powerJobs Jobs"** and press "Uninstall
