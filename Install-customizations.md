@@ -1,6 +1,6 @@
 If coolOrange released a new version for you and you don´t knot how and where to install the customizations, here you get some help.
 
-Some further information about the installer:
+Some information about the installer:
 * The installer overrides all files from an older version and leaves newer files unchanged. So if you want to install an older version then already installed or you just want to be sure you have the latest setup, please uninstall the current.
 
 Normally coolOrange releases three customizations-installer, when a new version is ready:
