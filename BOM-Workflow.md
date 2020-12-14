@@ -10,31 +10,19 @@ Here we will show you:
 
 ### Requirements
 
-The basics:
-+ The `structured` BOM must be enabled with Inventor inside the assemblies
-+ It is very important the Vault files have been **checked-in with Inventor** in this way its guaranteed that the CAD BOM is fully stored in Vault!
-  + Autoloader, Drag&Drop or other migrations can cause troubles!!
+Die Grundlagen:
++ Die `strukturierte` Stückliste muss mit Inventor in den Baugruppen aktiviert werden
++ Es ist sehr wichtig (!), dass die Vault-Dateien **mit Inventor eingecheckt wurden**. Auf diese Weise wird garantiert, dass die CAD-Stückliste vollständig in Vault gespeichert ist!
+   + Autoloader, Drag & Drop oder andere Migrationen können Probleme verursachen !!
 
-### Explanation
-
-For Vault **files**:
-+ The Inventor **structured** BOM is transferred to the ERP with consideration of the 'phantom', 'reference', 'purchase' and 'Inseparable' parts
-+ AutoCAD BOMs are very limited:
-  + Only without XRefs
-  + The BOM Properties must be named the same as in Inventor
-
-For Vault **items**:
-+ The article BOM is used and transferred to the ERP with consideration of switched off/deactivated rows.
-Questions
-
-### powerGate BOM Dialog
-
-This dialog is a standard of our coolOrange product powerGate and the [official documentation can be found here](https://www.coolorange.com/wiki/doku.php?id=powergate:bom_window)
 
 ### Troubleshooting
 ![error](https://user-images.githubusercontent.com/66059728/85734869-a20d8e80-b6fd-11ea-8ecf-15ebad74b8cd.png)
 
-If the BOM Dialog shows just the header with an error message like "check-out the file in Inventor and check it in again" then open the file in Inventor and go to the left. Right-click with the mouse on the iam and select check-out. Make sure all sub-parts are included and check it in again.
+Wenn im Stücklistendialog nur die Kopfzeile mit einer Fehlermeldung wie "Datei in Inventor auschecken und erneut einchecken" angezeigt wird:
+1. Öffnen Sie die Datei in Inventor und gehen Sie nach links. 
+1. Klicken Sie mit der rechten Maustaste auf den iam und wählen Sie Auschecken. 
+   1. Stellen Sie sicher, dass alle Unterteile ausgechecked werden, und checken Sie sie **alle** erneut ein.
 
 ![inventor](https://user-images.githubusercontent.com/66059728/85734525-67a3f180-b6fd-11ea-8a96-f1a4a60905fb.png)
 
