@@ -17,9 +17,14 @@ When all tests were **successful** then:
   + An email is sent out to coolOrange, the customer IT and the ERP team
     + Attached is a performance report of the ERP API calls in order to understand when some operations slowed down
 
+![image](https://user-images.githubusercontent.com/36075173/102881106-a6b4c480-444c-11eb-81b0-4d4d9e413f8f.png)
+
+
 When at least one test has **failed** then:
   + An email is sent out to coolOrange, the customer IT and the ERP team
     + Attached the test result as a `TRX` file
+
+![image](https://user-images.githubusercontent.com/36075173/102881115-a87e8800-444c-11eb-96c4-f4df43f655d3.png)
 
 **What should I do when an ERP test failed?**
 1. Understand what test failed: _Only the creation of the ERP Item or every test because the system is down?_
