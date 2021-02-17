@@ -1,10 +1,10 @@
 # XX.XX.XX
 
-`Type: phone call, project meeting`
+`phone call`,`project meeting`
 
 #### Attendees: 
 
-### Overview
+### General
 
 ### New Issues
 
