@@ -1,7 +1,5 @@
 # Contacts
 
-# Contacts
-
 - [Timezone Converter](https://www.timeanddate.com/worldclock/converter.html)
 - Ideal Meeting Time: `00`:00 `Customer`, `00`:00 coolOrange
 - Prefered Meeting Software: `MS Teams`, `GoToMeeting`
