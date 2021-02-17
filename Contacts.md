@@ -40,3 +40,4 @@
 | Konrad Leutenmayr | Sales | konrad.leutenmayr@coolorange.com | No | KonradLeutenmayr |
 | Marco Mirandola | Sales | marco.mirandola@coolorange.com | No | marcomirandola |
 | Nancy Cibotti | Sales | milt.capsimalis@coolorange.com | No | nancycibotti |
+| JC Davis | Sales | jc.davis@coolorange.com | No | |
