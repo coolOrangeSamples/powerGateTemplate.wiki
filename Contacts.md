@@ -28,8 +28,8 @@
 
 | Name | Role | Email | Notify | Username |
 | - | - | - | - | - |
-| Hannes Dosser | Development | hannes.dosser@coolorange.com | Budget | hannesdosser |
-| Lukas Stricker | Development | lukas.stricker@coolorange.com | Budget | lustricker |
+| Jakob Bertagnolli | Development | jakob.bertagnolli@coolorange.com | Budget | jakobbertagnolli |
+| René Diana | Developer | rene.diana@coolorange.com | Budget | dianarene |
 | Jordi Fabregat Junior| Development | jordi.fabregat.domenech@coolorange.com | Budget |JordiFabregatJunior
 | Jens Kieninger | Development | jens.kieninger@coolorange.com | Budget | kieninj |
 | Patrick Gruber | Development| patrick.gruber@coolorange.com | Budget | PatrickGrub |
@@ -37,6 +37,6 @@
 | Dean Brisson | Development | dean.brisson@coolorange.com | Budget | deanbrisson |
 | Melissa Thomas | Development | melissa.thomas@coolorange.com | Budget | melfrmpsu |
 | Georg Schwienbacher | Project Management | georg.schwienbacher@coolorange.com | Budget | georgschwienbacher |
-| Konrad Leutenmayr | Project Owner | konrad.leutenmayr@coolorange.com | No | KonradLeutenmayr |
-| Marco Mirandola | Project Owner | marco.mirandola@coolorange.com | No | marcomirandola |
-| Milt Capsimalis | Project Owner | milt.capsimalis@coolorange.com | No | miltcapsimalis |
+| Konrad Leutenmayr | Sales | konrad.leutenmayr@coolorange.com | No | KonradLeutenmayr |
+| Marco Mirandola | Sales | marco.mirandola@coolorange.com | No | marcomirandola |
+| Nancy Cibotti | Sales | milt.capsimalis@coolorange.com | No | nancycibotti |
