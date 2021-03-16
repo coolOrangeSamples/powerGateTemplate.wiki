@@ -1,5 +1,12 @@
-# Welcome in the wiki of {REPO_NAME}
+# Welcome to the wiki of `Customer`!
 
-### Project objective
+# Willkommen in der Wiki von `Kunde`!
 
-`Quote line items with budget to be added on project creation`
+#### Project Scope
+
+`add short description of the project`
+
+#### Internal References
+
+- [Quote PDF]()
+- [Quote]()
