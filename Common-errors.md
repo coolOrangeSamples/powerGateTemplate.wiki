@@ -18,8 +18,8 @@ If this does not solve the problem, try to stop the service, as described in the
 
   Pay close attention to the windows permissions:
 
-   * [Add exception](http://lexisnexis.custhelp.com/app/answers/answer_view/a_id/1081611/~/adding-exceptions-to-the-windows-firewall) for powerGate in firewall configuration  #TODO
-   * user requires permissions to **listen** and **register** HTTP bindings #TODO
+   * [Add exception](http://lexisnexis.custhelp.com/app/answers/answer_view/a_id/1081611/~/adding-exceptions-to-the-windows-firewall) for powerGate in firewall configuration  
+   * user requires permissions to **listen** and **register** HTTP bindings 
 
 * Make sure to have valid licenses on your systems. You can find it out by following the information in this [link](https://www.coolorange.com/wiki/doku.php?id=powergateserver:activation_and_trial_limitations).
 * Is the server machine reachable from a client? You can try to [ping](https://en.wikipedia.org/wiki/Ping_(networking_utility)) it from the client.
