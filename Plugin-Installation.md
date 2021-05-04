@@ -21,7 +21,7 @@ The latest version of the installer _([MSI file](https://docs.microsoft.com/en-u
 
 1. Download the installer as mentioned above
 1. Run the just downloaded setup
-1. **Important:** Restart the Windows Service "powerGateServer"
+1. **Important:** Restart the Windows Service "powerGateServer" or restart the powerGate Server Console (open as an administrator)
 1. Check the [[configuration of the installed Plugin| Plugin Configuration]] and may adjust it
 
 Install locations:
