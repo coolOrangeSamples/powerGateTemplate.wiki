@@ -1,4 +1,4 @@
-# Client installation for Vault and Inventor
+# Workstation Installation Manual
 
 ## Prerequisites
 
@@ -8,7 +8,7 @@
 + Autodesk Datastandard for Vault {YEAR}
 + Autodesk Inventor Professional {YEAR}
 + Autodesk Datastandard for Inventor {YEAR}
-+ [powerGate v20](http://download.coolorange.com/)
++ [powerGate Client v20](http://download.coolorange.com/)
   + [Installation Guide](https://www.coolorange.com/wiki/doku.php?id=powergate:installation)
 + [powerEvents v21 for Vault 2021](http://download.coolorange.com/)
   + [Installation Guide](https://www.coolorange.com/wiki/doku.php?id=powergate:installation)
