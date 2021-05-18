@@ -6,7 +6,7 @@
 
 + Operating System: Windows 7, Windows 8.1, Windows 10 / Windows Server 2012
 + .Net Framework 4.5 or higher
-+ [powerGateServer v19](http://download.coolorange.com/products/cO_powerGateServer19.0_x64.msi)
++ [powerGateServer v22](https://www.coolorange.com/download/)
   + [Installation Instruction](https://www.coolorange.com/wiki/doku.php?id=powergateserver:installation)
 
 ## Install ERP Plugin
