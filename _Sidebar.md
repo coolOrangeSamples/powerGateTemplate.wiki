@@ -83,6 +83,7 @@
 + [[C# ERP API Interface|ERP-C#-API]]
 + [[Monitoring of the ERP API |Monitoring-ERP-API]]
 + [[ERP Connection|ERP-Connection]]
++ [[Advanced topics|Advanced-topics]]
 + [[ERP Client Manual|ERP-Client]]
   
   
