@@ -27,7 +27,6 @@
 | Name | Role | Email | Notify | Username |
 | - | - | - | - | - |
 | Jakob Bertagnolli | Development | jakob.bertagnolli@coolorange.com | Budget | jakobbertagnolli |
-| René Diana | Developer | rene.diana@coolorange.com | Budget | dianarene |
 | Jordi Fabregat Junior| Development | jordi.fabregat.domenech@coolorange.com | Budget |JordiFabregatJunior
 | Jens Kieninger | Development | jens.kieninger@coolorange.com | Budget | kieninj |
 | Patrick Gruber | Development| patrick.gruber@coolorange.com | Budget | PatrickGrub |
