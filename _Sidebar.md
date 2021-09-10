@@ -60,14 +60,14 @@
 + [[ERP BOM Mapping|ERP-BOM-Mapping]]
 + [[Logging|Client-Logging]]
 
-<img src="https://user-images.githubusercontent.com/36075173/46519891-55738700-c87a-11e8-942e-04c7412ae5e0.png" height="35" width="35" alt="powerGateServer Logo" align="left">powerJobs
+<img src="https://user-images.githubusercontent.com/36075173/46519891-55738700-c87a-11e8-942e-04c7412ae5e0.png" height="35" width="35" alt="powerGateServer Logo" align="left">Job Processor Machine / powerJobs
 ------------------
 
 + [[Installation|Jobs-Installation]]
 + [[PDF Export|PDF-Export]]
 + [[Logging|Jobs-Logging]]
 
-<img src="https://user-images.githubusercontent.com/36075173/46519891-55738700-c87a-11e8-942e-04c7412ae5e0.png" height="35" width="35" alt="powerGateServer Logo" align="left"> ERP Server Plugin
+<img src="https://user-images.githubusercontent.com/36075173/46519891-55738700-c87a-11e8-942e-04c7412ae5e0.png" height="35" width="35" alt="powerGateServer Logo" align="left"> Vault Server Machine / powerGate Server Plugin
 ------------------
 
 ![connector](https://user-images.githubusercontent.com/36075173/46526345-47c7fc80-c88e-11e8-8f7b-855b88f2af06.png)
