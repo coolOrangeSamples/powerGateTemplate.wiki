@@ -9,6 +9,10 @@ On this page you can find:
 If you are the ERP Developer and ready for implementing the ERP API for coolOrange then:
 1. Select first your technology for example "Webservices"
 1. Read below the section on this technology.
+   1. For any doubts ask the responsible coolOrange developer
+1. When the ERP API is ready, then send coolOrange the test application, _[read "API sample application"](https://github.com/coolOrangeLabs/powerGateTemplate/issues/97)_
+   1. The purpose is to verify the API operations against a running development or test system.
+
 
 ## Technology: REST webservices
 
