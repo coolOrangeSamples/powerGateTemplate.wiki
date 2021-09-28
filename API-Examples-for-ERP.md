@@ -2,7 +2,7 @@
 
 In this page you can find:
 + Exact ERP operations what coolOrange expects with parameters.
-  + [Here "API minimum functions"]() you can find only a general overview, but here more detailed!
+  + Look at ["API minimum functions"](https://github.com/coolOrangeLabs/powerGateTemplate/issues/97) there you can find a general overview and here more details for developers.
 + Exact ERP properties
 
 
@@ -12,15 +12,15 @@ If you are the ERP Developer and ready for implementing the ERP API for coolOran
 
 ## REST webservices
 
-To make it simple what we as coolOrange expect, we created a public accessible Postman collection:
-+ 
+To make it simple what we as coolOrange expect, we created a public accessible [Postman](https://www.postman.com/) collection:
++ Request access here [![Run in Postman](https://run.pstmn.io/button.svg)](https://app.getpostman.com/run-collection/449025-2a87fae5-a69a-44fa-b87e-8543f21a7688?action=collection%2Ffork&collection-url=entityId%3D449025-2a87fae5-a69a-44fa-b87e-8543f21a7688%26entityType%3Dcollection%26workspaceId%3Dada86f7b-de1a-46bd-9f82-5c9689139a8d)
 
 ### REST Authentication
 
 We expect [BASIC authentication](https://en.wikipedia.org/wiki/Basic_access_authentication):
 ![image](https://user-images.githubusercontent.com/36075173/135048951-bbedc268-8570-4b9d-8d55-c9eaaea282b4.png)
 
-In POSTMAN its configurable via GUI but at the end it sets the following headers in each request:
+In Postman its configurable via GUI but at the end, it sets the following headers in each request:
 ![image](https://user-images.githubusercontent.com/36075173/135049041-80d046af-88c1-4163-b1b3-911299539350.png)
 
 
