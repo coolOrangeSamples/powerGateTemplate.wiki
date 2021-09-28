@@ -1,14 +1,14 @@
 # Overview
 
-In this page you can find:
-+ Exact ERP operations what coolOrange expects with parameters.
+On this page you can find:
++ Exact ERP operations with parameters what coolOrange expects.
   + Look at ["API minimum functions"](https://github.com/coolOrangeLabs/powerGateTemplate/issues/97) there you can find a general overview and here below you can find more details for ERP developers.
 + Exact ERP properties
 
 
 If you are the ERP Developer and ready for implementing the ERP API for coolOrange then:
 1. Select first your technology for example "Webservices"
-1. Read below the section of this technology.
+1. Read below the section on this technology.
 
 ## REST webservices
 
@@ -17,14 +17,21 @@ For webservices to make it simple what we as coolOrange expect, we created a pub
 
 ### REST Authentication
 
-We expect [BASIC authentication](https://en.wikipedia.org/wiki/Basic_access_authentication):
+We expect a [BASIC authentication](https://en.wikipedia.org/wiki/Basic_access_authentication):
++ In the Postman application the authentication is configurable via GUI, but at the end it sets the headers in each request:
+
 ![image](https://user-images.githubusercontent.com/36075173/135048951-bbedc268-8570-4b9d-8d55-c9eaaea282b4.png)
 
-In Postman its configurable via GUI but at the end, it sets the following headers in each request:
 ![image](https://user-images.githubusercontent.com/36075173/135049041-80d046af-88c1-4163-b1b3-911299539350.png)
 
+### REST operations in Postman
 
+You can select on the left side the different operations for items, boms and documents in Postman:
++ In `POST` _(Create)_ requests be aware of the `Auth`, `Headers` and `Body` tabs
++ In `PATCH` _(Update)_ requests be aware of the `Auth`, `Headers` and `Body` tabs
++ In `GET` _(Read)_ requests be aware of the `Auth` and `Headers` tabs
 
+![image](https://user-images.githubusercontent.com/36075173/135065555-520129a0-943a-431e-aea5-3d4bd975e521.png)
 
 ## C#
 
