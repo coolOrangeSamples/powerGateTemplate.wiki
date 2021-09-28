@@ -10,7 +10,7 @@ If you are the ERP Developer and ready for implementing the ERP API for coolOran
 1. Select first your technology for example "Webservices"
 1. Read below the section on this technology.
 
-## REST webservices
+## Technology: REST webservices
 
 For webservices to make it simple what we as coolOrange expect, we created a public accessible [Postman](https://www.postman.com/) collection:
 + Request access here [![Run in Postman](https://run.pstmn.io/button.svg)](https://app.getpostman.com/run-collection/449025-2a87fae5-a69a-44fa-b87e-8543f21a7688?action=collection%2Ffork&collection-url=entityId%3D449025-2a87fae5-a69a-44fa-b87e-8543f21a7688%26entityType%3Dcollection%26workspaceId%3Dada86f7b-de1a-46bd-9f82-5c9689139a8d)
@@ -33,7 +33,7 @@ You can select on the left side the different operations for items, boms and doc
 
 ![image](https://user-images.githubusercontent.com/36075173/135065555-520129a0-943a-431e-aea5-3d4bd975e521.png)
 
-## C#
+## Technology: C# SDK
 
 _If we get a .Net DLL for the ERP API, then we have prepared an interface of what we required._
 
