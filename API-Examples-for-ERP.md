@@ -2,7 +2,7 @@
 
 In this page you can find:
 + Exact ERP operations what coolOrange expects with parameters.
-  + Look at ["API minimum functions"](https://github.com/coolOrangeLabs/powerGateTemplate/issues/97) there you can find a general overview and here more details for developers.
+  + Look at ["API minimum functions"](https://github.com/coolOrangeLabs/powerGateTemplate/issues/97) there you can find a general overview and here below you can find more details for ERP developers.
 + Exact ERP properties
 
 
