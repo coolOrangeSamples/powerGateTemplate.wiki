@@ -16,8 +16,9 @@ If you are the ERP Developer and ready for implementing the ERP API for coolOran
 
 ## Technology: REST webservices
 
-We have created a public accessible [Postman](https://www.postman.com/) collection to make it simple what we as coolOrange expect:
-+ Request access here [![Run in Postman](https://run.pstmn.io/button.svg)](https://app.getpostman.com/run-collection/449025-2a87fae5-a69a-44fa-b87e-8543f21a7688?action=collection%2Ffork&collection-url=entityId%3D449025-2a87fae5-a69a-44fa-b87e-8543f21a7688%26entityType%3Dcollection%26workspaceId%3Dada86f7b-de1a-46bd-9f82-5c9689139a8d)
+We have created a public [Postman](https://www.postman.com/) collection to make it simple what we as coolOrange expect:
++ Read the [webservice documentation here](https://documenter.getpostman.com/view/449025/UUxzB87S)
++ To run the requests: [![Open in Postman the collection here](https://run.pstmn.io/button.svg)](https://app.getpostman.com/run-collection/449025-2a87fae5-a69a-44fa-b87e-8543f21a7688?action=collection%2Ffork&collection-url=entityId%3D449025-2a87fae5-a69a-44fa-b87e-8543f21a7688%26entityType%3Dcollection%26workspaceId%3Dada86f7b-de1a-46bd-9f82-5c9689139a8d)
 
 ### REST Authentication
 
