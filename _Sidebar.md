@@ -82,7 +82,7 @@
 
 + [[API Examples for ERP|API-Examples-for-ERP]]
   + [[Webservice Examples for ERP|Webservice-API-Example]]
-  + [[C# SDK  -  Examples for ERP|C%23-SDK-API-Example]]
+  + [[C# SDK  -  Examples for ERP|C#-SDK-API-Example]]
 + [[Monitoring of the ERP API |Monitoring-ERP-API]]
 + [[ERP Connection|ERP-Connection]]
 + [[Advanced topics|Advanced-topics]]
