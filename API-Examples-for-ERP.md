@@ -1,4 +1,32 @@
-## Details
+# Overview
+
+In this page you can find:
++ Exact ERP operations what coolOrange expects with parameters.
+  + [Here "API minimum functions"]() you can find only a general overview, but here more detailed!
++ Exact ERP properties
+
+
+If you are the ERP Developer and ready for implementing the ERP API for coolOrange then:
+1. Select first your technology for example "Webservices"
+1. Read below the section of this technology.
+
+## REST webservices
+
+To make it simple what we as coolOrange expect, we created a public accessible Postman collection:
++ 
+
+### REST Authentication
+
+We expect [BASIC authentication](https://en.wikipedia.org/wiki/Basic_access_authentication):
+![image](https://user-images.githubusercontent.com/36075173/135048951-bbedc268-8570-4b9d-8d55-c9eaaea282b4.png)
+
+In POSTMAN its configurable via GUI but at the end it sets the following headers in each request:
+![image](https://user-images.githubusercontent.com/36075173/135049041-80d046af-88c1-4163-b1b3-911299539350.png)
+
+
+
+
+## C#
 
 _If we get a .Net DLL for the ERP API, then we have prepared an interface of what we required._
 
