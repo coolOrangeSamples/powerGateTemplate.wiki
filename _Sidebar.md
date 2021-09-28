@@ -80,7 +80,7 @@
 
 #### Developers
 
-+ [[C# ERP API Interface|ERP-C#-API]]
++ [[API Examples for ERP|API-Examples-for-ERP]]
 + [[Monitoring of the ERP API |Monitoring-ERP-API]]
 + [[ERP Connection|ERP-Connection]]
 + [[Advanced topics|Advanced-topics]]
