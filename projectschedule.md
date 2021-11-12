@@ -10,7 +10,7 @@
 
 [powerGate Configuration Phase ](https://github.com/coolOrangeProjects/{REPO_NAME}/projects/2)
 
-### Business Logic (2 Weeks - 5th of October until 16th of October)
+### Business Logic (2-3 Weeks - 5th of October until 16th of October)
 [powerGate Business-logic Phase](https://github.com/coolOrangeProjects/{REPO_NAME}/projects/4)
 
 ### Integration (1 Week - 19th of October until 6th of November)
