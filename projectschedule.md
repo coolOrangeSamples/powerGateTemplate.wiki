@@ -1,33 +1,32 @@
 # Project schedule
 
-## Preparation
+![image](https://user-images.githubusercontent.com/31648966/141479048-990c8887-0fc5-4263-b36c-f9595ba81687.png)
 
-- collecting of the following resources/information
-  - access to a test environment [#1 Setup test environment](https://github.com/coolOrangeProjects/{REPO_NAME}/issues/1)
-  - prepare sample assemblies on the test environment [#2 prepare sample assemblies](https://github.com/coolOrangeProjects/{REPO_NAME}/issues/2)
-  - web services (or similar technology) of ERP system (documentation, sample call of functions)
+### Initalisation (3 Weeks - until 4th of September)
 
-## Specification
+[powerGate Initialisation](https://github.com/coolOrangeProjects/{REPO_NAME}/projects/1)
 
-- meeting between ERP provider and coolOrange to test web-services calls on the test environment
+### Configuration (2-3 Weeks - 7th of September until 2nd of October)
 
-## Implementation
+[powerGate Configuration Phase ](https://github.com/coolOrangeProjects/{REPO_NAME}/projects/2)
 
-- implementation of the standard coolOrange solution (f.e. powerGate)
-- presentation of the Workflow in Vault by coolOrange to the customer (enhanced/automated by coolOrange implementations)
+### Business Logic (2 Weeks - 5th of October until 16th of October)
+[powerGate Business-logic Phase](https://github.com/coolOrangeProjects/{REPO_NAME}/projects/4)
 
-## Test Phase
+### Integration (1 Week - 19th of October until 6th of November)
+[powerGate Integration Phase](https://github.com/coolOrangeProjects/{REPO_NAME}/projects/3)
 
-- Customer/reseller tests the implementation (feedback has to be documented on Github with comments/new issues)
-- weekly meetings between customer/reseller/coolOrange to clarify questions/possible solutions
+###  Testing (1 Week - 19th of October until 6th of November)
+[powerGate Integration Phase](https://github.com/coolOrangeProjects/{REPO_NAME}/projects/3)
 
-## Implementation of customer feedback
+### Implementation of customer business logic (X Weeks - 9th of November until 4th of December)
+[powerGate Business-logic Phase](https://github.com/coolOrangeProjects/{REPO_NAME}/projects/4)
+- implementation of the Business Logic features (2 days per week of development)
+- testing of customizations (3 days per week)
+- continuous testing and approval by the customer
 
-- implementation of the customer specific customisations (2 days per week of development (coolOrange))
-- testing of customisations (3 days per week) customer/reseller
-- continuous testing and approval of customer/reseller
-
-## Go Live
+## Go Live (Date)
+[powerGate Go-Live Phase](https://github.com/coolOrangeProjects/{REPO_NAME}/projects/6)
 - change to production environment
 - testing
 - support during installation of client installer etc.
