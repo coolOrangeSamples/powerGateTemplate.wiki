@@ -25,7 +25,7 @@
 - testing of customizations (3 days per week)
 - continuous testing and approval by the customer
 
-## Go Live (Date)
+### Go Live (Date)
 [powerGate Go-Live Phase](https://github.com/coolOrangeProjects/{REPO_NAME}/projects/6)
 - change to production environment
 - testing
